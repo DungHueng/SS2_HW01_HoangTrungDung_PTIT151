@@ -1,4 +1,4 @@
-# Giải bài tập: Cấu hình đa môi trường (Profiles) trong Spring Boot với Spring AI
+# Bài 1: Cấu hình đa môi trường (Profiles) trong Spring Boot với Spring AI
 
 ## Lựa chọn tối ưu: Phương án B
 
